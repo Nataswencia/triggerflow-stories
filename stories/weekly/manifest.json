@@ -130,5 +130,16 @@
     "date": "2026-12-13",
     "slot": "deviz",
     "file": "2026-12-13_deviz.mp4"
+  },
+  {
+    "status": "pending",
+    "attempts": 0,
+    "published_at": null,
+    "processing": false,
+    "processing_at": null,
+    "executed_by": [],
+    "date": "2026-12-14",
+    "slot": "deviz",
+    "file": "2026-12-14_deviz.mp4"
   }
 ]
