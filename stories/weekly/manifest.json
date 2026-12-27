@@ -515,5 +515,27 @@
     "date": "2026-12-29",
     "slot": "deviz_eclat",
     "file": "2026-12-29_deviz_eclat.mp4"
+  },
+  {
+    "status": "pending",
+    "attempts": 0,
+    "published_at": null,
+    "processing": false,
+    "processing_at": null,
+    "executed_by": [],
+    "date": "2026-12-30",
+    "slot": "deviz",
+    "file": "2026-12-30_deviz.mp4"
+  },
+  {
+    "status": "pending",
+    "attempts": 0,
+    "published_at": null,
+    "processing": false,
+    "processing_at": null,
+    "executed_by": [],
+    "date": "2026-12-30",
+    "slot": "deviz_eclat",
+    "file": "2026-12-30_deviz_eclat.mp4"
   }
 ]
